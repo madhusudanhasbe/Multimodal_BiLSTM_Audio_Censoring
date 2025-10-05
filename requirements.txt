@@ -1,0 +1,14 @@
+torch
+torchaudio
+librosa
+soundfile
+audioread
+resampy
+numpy
+pandas
+scikit-learn
+tqdm
+pyyaml
+matplotlib
+seaborn
+joblib

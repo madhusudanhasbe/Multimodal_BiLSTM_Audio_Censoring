@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Virtual Environment
+venv/
+env/
+.venv
+
+# PyTorch Models
+*.pth
+*.pt
+!models/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints
+
+# Data Files
+data/ASVspoof*
+data/cache/
+data/mfcc_cache/
+*.flac
+*.wav
+*.npy
+
+# IDE
+.vscode/
+.idea/
+*.DS_Store
+
+# Logs and Results
+results/
+logs/
+*.log
+runs/
+wandb/
+
+# Temporary
+*.tmp
+*.bak
